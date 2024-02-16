@@ -1,6 +1,7 @@
+[[File:OCP-open-system-firmware-v1-17a3x.png|right]]
 ==Welcome==
 
-Welcome to the OCP Open System Firmware Project.
+:Welcome to the OCP Open System Firmware Project.
 
 This Project is open to the public and we welcome all those who would like to be involved.
 
@@ -14,11 +15,16 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 
 :- [https://docs.google.com/document/d/1FAFE1apK4J2UVcOAoiJtU0-8MwUNoDnKAopBBF3JChw/edit Transition Schedule]
 
+:- [[Open_System_Firmware/Checklist]]
+
+:- [[Open_System_Firmware/Pilot]]
+
 ==Links==
 
 :- [https://wiki.gentoo.org/wiki/License_groups/BINARY-REDISTRIBUTABLE Examples of binary redistributable license]
 :- [https://docs.google.com/spreadsheets/d/1pag0tn5uBO-S-hSmEr_tXWHkCtZRqOugeg1L6vkMe6A/edit#gid=715452377 2021 Supplier Requirements]
 :- [https://docs.google.com/spreadsheets/d/16PxKoKnEuam21twl3hIe7z_hsBz9T4n9llsqHHyuZTU/edit#gid=0 Consolidated Checklist Effort]
+:- [https://github.com/opencomputeproject/OpenSystemFirmware/ OSF Github]
 
 ==Project Leadership==
 
@@ -34,32 +40,6 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 :- [https://ocp-all.groups.io/g/OCP-OSF Mailing List]
 :- [http://opencompute.org/projects/open-system-firmware/ OCP website]
 :- [http://opencompute.org/projects/projects-calendar/ OCP Calendar]
-
-==Checklist==
-
-Final document in the 2021 OCP Supplier Requirements:
-
-* [https://docs.google.com/spreadsheets/d/1pag0tn5uBO-S-hSmEr_tXWHkCtZRqOugeg1L6vkMe6A/edit#gid=963873675 2021 OCP Supplier Requirements]
-
-Previous versions:
-
-* [https://drive.google.com/file/d/1QNfgBdSKtHhviA21AceBNJDpGLqkCjso/view?usp=sharing OCP OSF Checklist (v1.1)]: October 1, 2020
-* [https://docs.google.com/spreadsheets/d/1QnFmJgk2AWyds3M6mYD7H2tP020HEcdIpTgH_H9px-8/edit OCP OSF Checklist Spreadsheet (v1.1)]: October 12, 2020
-* [https://drive.google.com/file/d/19PVSWingo89L5JKnU4IZ2B0b4nJlpYPv/view?usp=sharing OCP OSF Checklist (v1.0)]: April 30, 2020
-
-In the living document, you can comment and discuss future changes:
-
-* https://docs.google.com/document/d/1TmRIAUsmWe5gpux9k_hetDdp45yr9AeG5TpaArQJ4gM/edit
-
-
-==Pilot==
-
-# Read over the OSF checklist: https://docs.google.com/document/d/1TmRIAUsmWe5gpux9k_hetDdp45yr9AeG5TpaArQJ4gM/edit 
-# Copy and complete: https://docs.google.com/spreadsheets/u/2/d/1QnFmJgk2AWyds3M6mYD7H2tP020HEcdIpTgH_H9px-8/edit 
-# Email the spreadsheet and artifacts to: ron.minnich@ocproject.net anjaneya.chagam@ocproject.net  ryan.oleary@ocproject.net 
-# Once we review the artifacts, we will let you know if your firmware is OSF compliant and where improvements can be made.
-# Please feel free to include any suggestions for the process.
-
 
 ==Regular Project Calls==
 
@@ -81,6 +61,18 @@ Dial by your location
 ==Recordings from Past Calls==
 OCP Open System Firmware (OSF) Project Call
 
+:- [https://www.youtube.com/watch?v=NhugyD3LktY Feb 15, 2024]
+:- [https://www.youtube.com/watch?v=XSgtEmSlXE4 Feb 01, 2024]
+:- [https://www.youtube.com/watch?v=ISxtq1gOX6k Jan 18, 2024]
+:- [https://www.youtube.com/watch?v=xn4Ogxzvcfg Jan 04, 2024]
+:- [https://www.youtube.com/watch?v=bi9XYGKeHp0 Dec 27, 2023]
+:- [https://www.youtube.com/watch?v=YQzBGUD0KOE Dec 07, 2023]
+:- [https://www.youtube.com/watch?v=mnh6pqjGZI8 Nov 29, 2023]
+:- [https://www.youtube.com/watch?v=ws0lXylVjfQ Nov 09, 2023]
+:- [https://www.youtube.com/watch?v=rDfudJSOqDE Nov 01, 2023]
+:- [https://www.youtube.com/watch?v=XubVTQH1ulk Oct 26, 2023]
+:- [https://www.youtube.com/watch?v=oe1QD4frDnY Oct 12, 2023]
+:- [https://www.youtube.com/watch?v=4UUmj7MW-ao Oct 04, 2023]
 :- [https://www.youtube.com/watch?v=gOB4JdUPybA August 31, 2023]
 :- [https://www.youtube.com/watch?v=QkEAGZhzGRo July 6, 2023]
 :- [https://www.youtube.com/watch?v=PLZmfXsYMdo June 28, 2023] 
