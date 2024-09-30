@@ -1,21 +1,17 @@
 ==Welcome==
 
-:Welcome to the OCP Open System Firmware Project.
+Welcome to the OCP Open System Firmware Project!
 
 This Project is open to the public and we welcome all those who would like to be involved.
 
-Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
+:<em>Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.</em>
 
 ==Documents==
 
 :- [https://docs.google.com/document/d/1nM2-xQCb1Tc3MIoqAcx8oWsQy2w2PDDOXtOuokH8vkY/edit# Governance]
-
 :- [https://docs.google.com/document/d/1pvb4cyQIdXzOtmCb1y6o_6JBnJOx9DkdrMHeYHb5LU0/edit Charter]
-
 :- [https://docs.google.com/document/d/1FAFE1apK4J2UVcOAoiJtU0-8MwUNoDnKAopBBF3JChw/edit Transition Schedule]
-
 :- [[Open_System_Firmware/Checklist]]
-
 :- [[Open_System_Firmware/Pilot]]
 
 ==Links==
@@ -28,11 +24,17 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 ==Project Leadership==
 
 ===Incubation Committee Representative===
+
 :- [mailto:dong.wei@ocproject.net Dong Wei] (ARM)
 
 ===Project Leads===
+
 :- [mailto:sammy.nachimuthu@ocproject.net Sammy Nachimuthu] (Intel)
 :- [mailto:geshijian@bytedance.com Nill Ge] (ByteDance)
+
+==OCP Marketplace==
+
+:- [https://www.opencompute.org/products?cloud_products%5BrefinementList%5D%5Bsoftware.categories.All%20Open%20Source%20Firmware%5D%5B0%5D=DMTF%20Redfish&cloud_products%5BrefinementList%5D%5Bsoftware.categories.All%20Open%20Source%20Firmware%5D%5B1%5D=AMI%20Aptio%20OpenEdition%E2%84%A2&cloud_products%5BrefinementList%5D%5Bsoftware.categories.All%20Open%20Source%20Firmware%5D%5B2%5D=AMI%20MegaRAC%20OpenEdition%E2%84%A2&cloud_products%5BrefinementList%5D%5Bsoftware.categories.All%20Open%20Source%20Firmware%5D%5B3%5D=OpenBMC&cloud_products%5BrefinementList%5D%5Bsoftware.categories.All%20Open%20Source%20Firmware%5D%5B4%5D=Coreboot&cloud_products%5BrefinementList%5D%5Bsoftware.categories.All%20Open%20Source%20Firmware%5D%5B5%5D=LinuxBoot&cloud_products%5BrefinementList%5D%5Bsoftware.categories.All%20Open%20Source%20Firmware%5D%5B6%5D=OCP%20S.A.F.E.&cloud_products%5BrefinementList%5D%5Bsoftware.categories.All%20Open%20Source%20Firmware%5D%5B7%5D=Open%20Systems%20Firmware Open Platform Firmware Products]
 
 ==Get Involved==
 
@@ -54,12 +56,15 @@ Dial by your location
 :- +1 669 900 6833 US (San Jose)
 :- +1 253 215 8782 US (Tacoma)
 :- +1 346 248 7799 US (Houston)
-
 :- Meeting ID: 856 4140 8130
 
 ==Recordings from Past Calls==
-OCP Open System Firmware (OSF) Project Call
 
+===2024===
+:- [https://www.youtube.com/watch?v=j2gtdOAGAMU Sep 26, 2024]
+:- [https://www.youtube.com/watch?v=_D4bkrMNxdM Sep 12, 2024]
+:- [https://www.youtube.com/watch?v=Upa_L8E6NkU Aug 29, 2024]
+:- [https://www.youtube.com/watch?v=Ki99OhegorA Aug 15, 2024]
 :- [https://www.youtube.com/watch?v=n3cYzWrLZ0A Jun 20, 2024]
 :- [https://www.youtube.com/watch?v=XbE_fLPFrak Jun 06, 2024]
 :- [https://www.youtube.com/watch?v=DwK4y6MKOZA May 29, 2024]
@@ -74,6 +79,8 @@ OCP Open System Firmware (OSF) Project Call
 :- [https://www.youtube.com/watch?v=XSgtEmSlXE4 Feb 01, 2024]
 :- [https://www.youtube.com/watch?v=ISxtq1gOX6k Jan 18, 2024]
 :- [https://www.youtube.com/watch?v=xn4Ogxzvcfg Jan 04, 2024]
+
+===2023===
 :- [https://www.youtube.com/watch?v=bi9XYGKeHp0 Dec 27, 2023]
 :- [https://www.youtube.com/watch?v=YQzBGUD0KOE Dec 07, 2023]
 :- [https://www.youtube.com/watch?v=mnh6pqjGZI8 Nov 29, 2023]
@@ -91,6 +98,8 @@ OCP Open System Firmware (OSF) Project Call
 :- [https://www.youtube.com/watch?v=JQfJo-50Rd8 March 28, 2023]
 :- [https://www.youtube.com/watch?v=XbRJ0n9JjyA March 21, 2023]
 :- [https://www.youtube.com/watch?v=D9OgbesB3J0 February 2, 2023]
+
+===2022===
 :- [https://www.youtube.com/watch?v=NbCs9Oydso8 December 14th, 2022]
 :- [https://www.youtube.com/watch?v=LROoAHdVAvg November 16th, 2022]
 :- [https://www.youtube.com/watch?v=fPz6Uia4Lpo November 2nd, 2022]
@@ -110,6 +119,8 @@ OCP Open System Firmware (OSF) Project Call
 :- January 26th, 2022 Call not recorded
 :- January 20th, 2022 Call not recorded
 :- [https://docs.google.com/document/d/18rt7_k4DjLKHKPZ55rwxfp9pElv2-EP75nnHY6U3PL4/edit Call Agenda]
+
+===2021===
 :- [https://www.youtube.com/watch?v=D7x4bHzZfPI December 9th, 2021]
 :- [https://www.youtube.com/watch?v=eD5tyogJPXs October 14th, 2021]
 :- [https://www.youtube.com/watch?v=oB4oW50YvMk September 30th, 2021]
@@ -131,6 +142,8 @@ OCP Open System Firmware (OSF) Project Call
 :- [https://www.youtube.com/watch?v=CjZt9i6lQMs February 18th, 2021]
 :- [https://www.youtube.com/watch?v=gVYS1G_TUeo APAC Timezone Call - January 27th, 2021]
 :- [https://www.youtube.com/watch?v=0P2sbsfmFOE January 21st, 2021]
+
+===2020===
 :- [https://www.youtube.com/watch?v=tcmsC6ExVgA October 15th, 2020]
 :- [https://www.youtube.com/watch?v=0TJhYD94LYY October 1st, 2020]
 :- [https://www.youtube.com/watch?v=CfSgi5caOy0 September 17th, 2020]
@@ -148,6 +161,8 @@ OCP Open System Firmware (OSF) Project Call
 :- [https://www.youtube.com/watch?v=fYkjc6xnoRM&feature=youtu.be February 6th, 2020]
 :- [https://www.youtube.com/watch?v=XTTfmai4WwM&feature=youtu.be January 23rd, 2020]
 :- [https://www.youtube.com/watch?v=nfM9PLuMcAM&feature=youtu.be January 9th, 2020]
+
+===2019===
 :- [https://www.youtube.com/watch?v=46xNDikB_OA&feature=youtu.be December 13th, 2019]
 :- [https://www.youtube.com/watch?v=e0yUzcWZTjI&feature=youtu.be November 14th, 2019]
 :- [https://www.youtube.com/watch?v=OL799Outwl8&feature=youtu.be October 17th, 2019]
@@ -161,6 +176,8 @@ OCP Open System Firmware (OSF) Project Call
 :- [https://www.youtube.com/watch?v=i_VN_u4wswU&feature=youtu.be April 18th, 2019]
 :- [https://www.youtube.com/watch?v=JS5l8SwzK6Y&feature=youtu.be April 4th, 2019]
 :- [https://www.youtube.com/watch?v=gAs-rZh17r0&feature=youtu.be January 24th, 2019]
+
+===2018===
 :- [https://www.youtube.com/watch?v=FzTl4uyEd4A&feature=youtu.be December 13th, 2018]
 :- [https://www.youtube.com/watch?v=ugYS9Jo7wnk&feature=youtu.be Nov 29th, 2018]
 :- [https://www.youtube.com/watch?v=YiZIHBlfBJM&feature=youtu.be Nov 1st, 2018]
