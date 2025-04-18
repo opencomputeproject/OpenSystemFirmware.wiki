@@ -30,6 +30,8 @@ This Project is open to the public and we welcome all those who would like to be
 ===Project Leads===
 
 :- [mailto:sammy.nachimuthu@ocproject.net Sammy Nachimuthu] (Intel)
+:- [mailto:raj.kapoor@ocproject.net Raj Kapoor] (AMD)
+:- [mailto:verdun@hpe.com Jean-Marie Verdun] (HPe)
 :- [mailto:geshijian@bytedance.com Nill Ge] (ByteDance)
 
 ==OCP Marketplace==
@@ -59,6 +61,15 @@ Dial by your location
 :- Meeting ID: 856 4140 8130
 
 ==Recordings from Past Calls==
+
+===2025===
+:- [https://www.youtube.com/watch?v=RMcZ1gDFdYg Apr 10, 2025]
+:- [https://www.youtube.com/watch?v=Erkk_nf2FOE Mar 13, 2025]
+:- [https://www.youtube.com/watch?v=IuFWOv3JKqk Feb 27, 2025]
+:- [https://www.youtube.com/watch?v=untUxPppxaM Feb 13, 2025]
+:- [https://www.youtube.com/watch?v=XIEIy33crgg Feb 05, 2025]
+:- [https://www.youtube.com/watch?v=6O_foecSCXM Jan 30, 2025]
+:- [https://www.youtube.com/watch?v=xytTwcS4ZP8 Jan 16, 2025]
 
 ===2024===
 :- [https://www.youtube.com/watch?v=EtqZNhaA7xw Dec 19, 2024]
