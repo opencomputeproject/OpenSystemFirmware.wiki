@@ -1,3 +1,4 @@
+![OCP-open-platform-firmware](https://github.com/user-attachments/assets/d7e9f5be-bbd8-4558-86a7-fafaa33578c7)
 ==Welcome==
 
 Welcome to the OCP Open System Firmware Project!
