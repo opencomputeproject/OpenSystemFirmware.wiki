@@ -38,7 +38,20 @@ This Project is open to the public and we welcome all those who would like to be
 
 ==Workstreams==
 
-:- [https://www.opencompute.org/projects/open-system-firmware Open Silicon Firmware Interface (openSFI)] 
+===Open Silicon Firmware Interface (openSFI)===
+
+Workstream leads
+:- [mailto:raj.kapoor@ocproject.net Raj Kapoor] (AMD)
+:- [mailto:allison.goodman@intel.com Allison Goodman] (Intel)
+
+:- [https://www.opencompute.org/projects/open-system-firmware Open Silicon Firmware Interface (openSFI)]
+
+===Unified Platform Configuration (UPC)=== 
+
+Workstream leads
+:- [mailto:Felixp@ami.com Felix Polyudov] (AMI)
+:- [mailto:tim.lewis@insyde.com Tim Lewis] (Insyde)
+
 :- [https://www.opencompute.org/projects/open-system-firmware Unified Platform Configuration (UPC)] 
 
 ==OCP Marketplace==
