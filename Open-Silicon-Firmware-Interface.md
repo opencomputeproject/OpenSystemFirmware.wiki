@@ -50,14 +50,16 @@ Common Silicon Firmware Interface: Define an open, abstraction layer for silicon
 • End-to-end platform firmware solutions: openSFI defines an interface specification, not a complete firmware stack or end-to-end platform firmware implementation.
 • Vendor-specific firmware implementations: The initiative does not dictate how silicon vendors implement their underlying initialization firmware, only how they expose a standardized interface.
 
-## Workstream Team Members:
+## Workstream Team Leads:
 * [Allison Goodman, Intel](mailto:allison.goodman@intel.com])
+* [Raj Kapoor, AMD](mailto:raj.kapoor@amd.com)
+
+## Workstream Team Members:
 * [Bertrand Achard, Google](mailto:bachard@google.com)
 * [Christian Walter, 9Elements](mailto:christian.walter@9elements.com) 
 * [Paul Grimes, AMD](mailto:Paul.Grimes@amd.com)
 * [Ian Goegebuer, Google](mailto:goegebuer@google.com)
 * [Nill Geshijian, Bytedance](mailto:nill.geshijian@ocproject.net) 
-* [Raj Kapoor, AMD](mailto:raj.kapoor@amd.com)
 * [Srini Narayana, AMI](mailto:SriniN@ami.com)
 * [Stephen Gentile, Insyde](mailto:stephen.gentile@insyde.com)
 * [Tim Lewis, Inside](mailto:tim.lewis@insyde.com)
