@@ -31,10 +31,15 @@ This Project is open to the public and we welcome all those who would like to be
 
 ===Project Leads===
 
-:- [mailto:sammy.nachimuthu@ocproject.net Sammy Nachimuthu] (Intel)
+:- [mailto:sammy.nachimuthu@ocproject.net Sammy Nachimuthu]
 :- [mailto:raj.kapoor@ocproject.net Raj Kapoor] (AMD)
 :- [mailto:verdun@hpe.com Jean-Marie Verdun] (HPe)
 :- [mailto:geshijian@bytedance.com Nill Ge] (ByteDance)
+
+==Workstreams==
+
+:- [https://www.opencompute.org/projects/open-system-firmware Open Silicon Firmware Interface (openSFI)] 
+:- [https://www.opencompute.org/projects/open-system-firmware Unified Platform Configuration (UPC)] 
 
 ==OCP Marketplace==
 
@@ -48,7 +53,7 @@ This Project is open to the public and we welcome all those who would like to be
 
 ==Regular Project Calls==
 
-This project meets every other week on Thursday  from 10-11 AM US/Pacific (please check the call calendar). 
+This project meets every other week on Thursday  from 9-10 AM US/Pacific (please check the call calendar). 
 
 :- [https://www.opencompute.org/projects/open-system-firmware Call Calendar]
 :- [https://opencompute-org.zoom.us/j/85641408130?pwd=Nk1kc0dybkVVbWlVQVF5WjJTWG1KZz09 Call Link]
