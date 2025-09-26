@@ -38,28 +38,30 @@ Uphold the core OCP principles of efficiency, scalability, sustainability, and o
 ## In-Scope:
 Common Silicon Firmware Interface: Define an open, abstraction layer for silicon initialization that can be adopted across multiple vendors. ·       Where feasible, allow extensibility to support future SoC architectures.
 
-• Architecture Framework Specification: Develop a clear, vendor-neutral specification to guide implementation and ensure interoperability.
-• Proof of Concepts (PoCs): Team may create framework PoCs where possible or applicable to vet the proposed interface and demonstrate use cases. 
-• Alignment with x86EAG (x86 Ecosystem Advisory Group) and OCP Tenets: Ensure the framework supports ease of integration in the open hardware & software stack ecosystem through a focus on security, efficiency, sustainability, and industry collaboration.
-• Industry Collaboration: Engage silicon vendors, firmware vendors, platform integrators, and hyperscalers to drive adoption and alignment. In addition, collaboration with firmware vendors and hyperscalers will be critical in shaping the architecture definition and developing PoCs.
+* Architecture Framework Specification: Develop a clear, vendor-neutral specification to guide implementation and ensure interoperability.
+* Proof of Concepts (PoCs): Team may create framework PoCs where possible or applicable to vet the proposed interface and demonstrate use cases. 
+* Alignment with x86EAG (x86 Ecosystem Advisory Group) and OCP Tenets: Ensure the framework supports ease of integration in the open hardware & software stack ecosystem through a focus on security, efficiency, sustainability, and industry collaboration.
+* Industry Collaboration: Engage silicon vendors, firmware vendors, platform integrators, and hyperscalers to drive adoption and alignment. In addition, collaboration with firmware vendors and hyperscalers will be critical in shaping the architecture definition and developing PoCs.
 
 ## Out-of-Scope:
-• Support for non-x86 ISAs: The scope is strictly limited to Intel and AMD x86 host SoCs. Other architectures, such as ARM, RISC-V, and Power, are out of scope.
-• Unification of Silicon Initialization Firmware: The goal is not to merge all silicon initialization firmware into a single solution but to provide a common interface for interoperability.
-• Firmware standardization for non-host silicon: The focus is on platform host SoCs, excluding standalone accelerators, GPUs, networking devices, and storage controllers unless they are integrated as part of an x86 host SoC.
-• End-to-end platform firmware solutions: openSFI defines an interface specification, not a complete firmware stack or end-to-end platform firmware implementation.
-• Vendor-specific firmware implementations: The initiative does not dictate how silicon vendors implement their underlying initialization firmware, only how they expose a standardized interface.
+* Support for non-x86 ISAs: The scope is strictly limited to Intel and AMD x86 host SoCs. Other architectures, such as ARM, RISC-V, and Power, are out of scope.
+* Unification of Silicon Initialization Firmware: The goal is not to merge all silicon initialization firmware into a single solution but to provide a common interface for interoperability.
+* Firmware standardization for non-host silicon: The focus is on platform host SoCs, excluding standalone accelerators, GPUs, networking devices, and storage controllers unless they are integrated as part of an x86 host SoC.
+* End-to-end platform firmware solutions: openSFI defines an interface specification, not a complete firmware stack or end-to-end platform firmware implementation.
+* Vendor-specific firmware implementations: The initiative does not dictate how silicon vendors implement their underlying initialization firmware, only how they expose a standardized interface.
 
 ## Workstream Team Leads:
 * [Allison Goodman, Intel](mailto:allison.goodman@intel.com])
 * [Raj Kapoor, AMD](mailto:raj.kapoor@amd.com)
 
 ## Workstream Team Members:
+* [Allison Goodman, Intel](mailto:allison.goodman@intel.com])
 * [Bertrand Achard, Google](mailto:bachard@google.com)
 * [Christian Walter, 9Elements](mailto:christian.walter@9elements.com) 
 * [Paul Grimes, AMD](mailto:Paul.Grimes@amd.com)
 * [Ian Goegebuer, Google](mailto:goegebuer@google.com)
-* [Nill Geshijian, Bytedance](mailto:nill.geshijian@ocproject.net) 
+* [Nill Geshijian, Bytedance](mailto:nill.geshijian@ocproject.net)
+* [Raj Kapoor, AMD](mailto:raj.kapoor@amd.com) 
 * [Srini Narayana, AMI](mailto:SriniN@ami.com)
 * [Stephen Gentile, Insyde](mailto:stephen.gentile@insyde.com)
 * [Tim Lewis, Inside](mailto:tim.lewis@insyde.com)
