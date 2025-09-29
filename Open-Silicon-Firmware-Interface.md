@@ -51,18 +51,29 @@ Common Silicon Firmware Interface: Define an open, abstraction layer for silicon
 * Vendor-specific firmware implementations: The initiative does not dictate how silicon vendors implement their underlying initialization firmware, only how they expose a standardized interface.
 
 ## Workstream Team Leads:
-* [Allison Goodman, Intel](mailto:allison.goodman@intel.com])
-* [Raj Kapoor, AMD](mailto:raj.kapoor@amd.com)
+| Organization | Representative |
+| :---- | :---- |
+| Advanced Micro Devices (AMD) | Raj Kapoor |
+| Intel | Allison Goodman |
 
 ## Workstream Team Members:
-* [Allison Goodman, Intel](mailto:allison.goodman@intel.com])
-* [Bertrand Achard, Google](mailto:bachard@google.com)
-* [Christian Walter, 9Elements](mailto:christian.walter@9elements.com) 
-* [Paul Grimes, AMD](mailto:Paul.Grimes@amd.com)
-* [Ian Goegebuer, Google](mailto:goegebuer@google.com)
-* [Nill Geshijian, Bytedance](mailto:nill.geshijian@ocproject.net)
-* [Raj Kapoor, AMD](mailto:raj.kapoor@amd.com) 
-* [Srini Narayana, AMI](mailto:SriniN@ami.com)
-* [Stephen Gentile, Insyde](mailto:stephen.gentile@insyde.com)
-* [Tim Lewis, Inside](mailto:tim.lewis@insyde.com)
+| Organization | Representative |
+| :---- | :---- |
+| 3mdeb | Piotr Król |
+| 9elements | Christian Walter |
+| Advanced Micro Devices (AMD) | Raj Kapoor Rennie, Albert Roth, Martin Gopal, Pradeep Wilson, Mark Grimes, Paul |
+| AMI US Holdings Inc. | Srini Narayana |
+| ARM | Senthil Ramakrishnan Jose Marinho |
+| ByteDance | Nill Ge |
+| Google | Ian Goegebuer  Amber Huffman Bertrand Achard |
+| Hewlett Packard Enterprise (HPe) | Jean-Marie Verdun |
+| Insyde Software | Tim Lewis Gentile, Stephen |
+| Intel | Allison Goodman, Michael D Kinney |
+| Microsoft | Giri Mudusuru |
+| MiTAC | Hancock Chang |
+| Open Source Firmware Foundation (OSFF) | Christian Walter  |
+
+
+
+
 
