@@ -34,7 +34,7 @@ The **Unified Platform Configuration (UPC)** workstream is dedicated to establis
 | | [Gopal, Pradeep](mailto:pradeep.gopal@amd.com)|
 | | [Wilson, Mark](mailto:mark.wilson@amd.com)|
 | | [Grimes, Paul](mailto:paul.grimes@amd.com)  |
-| AMI US Holdings Inc. | [Felix Polyudov, AMI](mailto:Felixp@ami.com) |
+| AMI US Holdings Inc. | [Felix Polyudov](mailto:Felixp@ami.com) |
 | | [Srini Narayana](mailto:SriniN@ami.com) |
 | ARM | [Senthil Ramakrishnan](mailto:senthil.ramakrishnan@arm.com)|
 | | [Jose Marinho](mailto:jose.marinho@arm.com) |
