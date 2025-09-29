@@ -18,17 +18,36 @@ The **Unified Platform Configuration (UPC)** workstream is dedicated to establis
 * **Providing a common access interface** – Defining programming abstractions that allow structured access and modification of configuration data, ensuring consistency across implementations.
 
 ## Workstream Team Leads:
-* [Felix Polyudov, AMI](mailto:Felixp@ami.com)
-* [Tim Lewis, Insyde](tim.lewis@insyde.com)
+| Organization | Representative |
+| :---- | :---- |
+| AMI US Holdings Inc. | [Felix Polyudov](mailto:Felixp@ami.com) |
+| Insyde Software | [Tim Lewis](mailto:tim.lewis@insyde.com) |
 
 ## Workstream Team Members:
-* [Allison Goodman, Intel](mailto:allison.goodman@intel.com])
-* [Bertrand Achard, Google](mailto:bachard@google.com)
-* [Christian Walter, 9Elements](mailto:christian.walter@9elements.com) 
-* [Paul Grimes, AMD](mailto:Paul.Grimes@amd.com)
-* [Ian Goegebuer, Google](mailto:goegebuer@google.com)
-* [Nill Geshijian, Bytedance](mailto:nill.geshijian@ocproject.net) 
-* [Raj Kapoor, AMD](mailto:raj.kapoor@amd.com)
-* [Srini Narayana, AMI](mailto:SriniN@ami.com)
-* [Stephen Gentile, Insyde](mailto:stephen.gentile@insyde.com)
-* [Tim Lewis, Inside](mailto:tim.lewis@insyde.com)
+| Organization | Representative |
+| :---- | :---- |
+| 3mdeb | [Piotr Król](mailto:piotr.krol@3mdeb.com) |
+| 9elements | [Christian Walter](mailto:christian.walter@9elements.com) |
+| Advanced Micro Devices (AMD) | [Raj Kapoor](mailto:raj.kapoor@amd.com)|
+| | [Rennie, Albert](mailto:albert.rennie@amd.com)|
+| | [Roth, Martin](mailto:martin.roth@amd.com)|
+| | [Gopal, Pradeep](mailto:pradeep.gopal@amd.com)|
+| | [Wilson, Mark](mailto:mark.wilson@amd.com)|
+| | [Grimes, Paul](mailto:paul.grimes@amd.com)  |
+| AMI US Holdings Inc. | [Felix Polyudov, AMI](mailto:Felixp@ami.com) |
+| | [Srini Narayana](mailto:SriniN@ami.com) |
+| ARM | [Senthil Ramakrishnan](mailto:senthil.ramakrishnan@arm.com)|
+| | [Jose Marinho](mailto:jose.marinho@arm.com) |
+| ByteDance | [Nill Ge](mailto:geshijian@bytedance.com) |
+| Google | [Ian Goegebuer](mailto:goegebuer@google.com) |
+| |  [Amber Huffman](mailto:amberhuffman@google.com) |
+| | [Bertrand Achard](mailto:bachard@google.com) |
+| Hewlett Packard Enterprise (HPe) | [Jean-Marie Verdun](mailto:verdun@hpe.com) |
+| Insyde Software | [Tim Lewis](mailto:tim.lewis@insyde.com) |
+| |  [Gentile, Stephen](mailto:stephen.gentile@insyde.com) |
+| Intel | [Allison Goodman](mailto:allison.goodman@intel.com) |
+| | [Michael D Kinney](mailto:michael.d.kinney@intel.com) |
+| Microsoft | [Giri Mudusuru](mailto:girimudusuru@microsoft.com) |
+| MiTAC | [Hancock Chang](mailto:hancock.chang@mitaccomputing.com) |
+| Open Source Firmware Foundation (OSFF) | [Christian Walter](mailto:christian.walter@9elements.com)  |
+
