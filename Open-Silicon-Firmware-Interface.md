@@ -53,25 +53,35 @@ Common Silicon Firmware Interface: Define an open, abstraction layer for silicon
 ## Workstream Team Leads:
 | Organization | Representative |
 | :---- | :---- |
-| Advanced Micro Devices (AMD) | Raj Kapoor |
-| Intel | Allison Goodman |
+| Advanced Micro Devices (AMD) | [Raj Kapoor](mailto:raj.kapoor@amd.com) |
+| Intel | [Allison Goodman](mailto:allison.goodman@intel.com) |
 
 ## Workstream Team Members:
 | Organization | Representative |
 | :---- | :---- |
-| 3mdeb | Piotr Król |
-| 9elements | Christian Walter |
-| Advanced Micro Devices (AMD) | Raj Kapoor Rennie, Albert Roth, Martin Gopal, Pradeep Wilson, Mark Grimes, Paul |
-| AMI US Holdings Inc. | Srini Narayana |
-| ARM | Senthil Ramakrishnan Jose Marinho |
-| ByteDance | Nill Ge |
-| Google | Ian Goegebuer  Amber Huffman Bertrand Achard |
-| Hewlett Packard Enterprise (HPe) | Jean-Marie Verdun |
-| Insyde Software | Tim Lewis Gentile, Stephen |
-| Intel | Allison Goodman, Michael D Kinney |
-| Microsoft | Giri Mudusuru |
-| MiTAC | Hancock Chang |
-| Open Source Firmware Foundation (OSFF) | Christian Walter  |
+| 3mdeb | [Piotr Król](mailto:piotr.krol@3mdeb.com) |
+| 9elements | [Christian Walter](mailto:christian.walter@9elements.com) |
+| Advanced Micro Devices (AMD) | [Raj Kapoor](mailto:raj.kapoor@amd.com)|
+| | [Rennie, Albert](mailto:albert.rennie@amd.com)|
+| | [Roth, Martin](mailto:martin.roth@amd.com)|
+| | [Gopal, Pradeep](mailto:pradeep.gopal@amd.com)|
+| | [Wilson, Mark](mailto:mark.wilson@amd.com)|
+| | [Grimes, Paul](mailto:paul.grimes@amd.com)  |
+| AMI US Holdings Inc. | [Srini Narayana](mailto:SriniN@ami.com) |
+| ARM | [Senthil Ramakrishnan](mailto:senthil.ramakrishnan@arm.com)|
+| | [Jose Marinho](mailto:jose.marinho@arm.com) |
+| ByteDance | [Nill Ge](mailto:geshijian@bytedance.com) |
+| Google | [Ian Goegebuer](mailto:goegebuer@google.com) |
+| |  [Amber Huffman](mailto:amberhuffman@google.com) |
+| | [Bertrand Achard](mailto:bachard@google.com) |
+| Hewlett Packard Enterprise (HPe) | [Jean-Marie Verdun](mailto:verdun@hpe.com) |
+| Insyde Software | [Tim Lewis](mailto:tim.lewis@insyde.com) |
+| |  [Gentile, Stephen](mailto:stephen.gentile@insyde.com) |
+| Intel | [Allison Goodman](mailto:allison.goodman@intel.com) |
+| | [Michael D Kinney](mailto:michael.d.kinney@intel.com) |
+| Microsoft | [Giri Mudusuru](mailto:girimudusuru@microsoft.com) |
+| MiTAC | [Hancock Chang](mailto:hancock.chang@mitaccomputing.com) |
+| Open Source Firmware Foundation (OSFF) | [Christian Walter](mailto:christian.walter@9elements.com)  |
 
 
 
