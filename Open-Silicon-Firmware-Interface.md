@@ -68,6 +68,7 @@ Common Silicon Firmware Interface: Define an open, abstraction layer for silicon
 | | [Wilson, Mark](mailto:mark.wilson@amd.com)|
 | | [Grimes, Paul](mailto:paul.grimes@amd.com)  |
 | AMI US Holdings Inc. | [Srini Narayana](mailto:SriniN@ami.com) |
+| | [Felix Polyudov](mailto:Felixp@ami.com) |
 | ARM | [Senthil Ramakrishnan](mailto:senthil.ramakrishnan@arm.com)|
 | | [Jose Marinho](mailto:jose.marinho@arm.com) |
 | ByteDance | [Nill Ge](mailto:geshijian@bytedance.com) |
