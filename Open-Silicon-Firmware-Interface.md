@@ -50,6 +50,9 @@ Common Silicon Firmware Interface: Define an open, abstraction layer for silicon
 * End-to-end platform firmware solutions: openSFI defines an interface specification, not a complete firmware stack or end-to-end platform firmware implementation.
 * Vendor-specific firmware implementations: The initiative does not dictate how silicon vendors implement their underlying initialization firmware, only how they expose a standardized interface.
 
+## OCP Contributions:
+* [**Open Silicon Firmware Interface (openSFI) Firmware Architecture Specification (FAS) v. 0.3**](https://www.opencompute.org/documents/open-silicon-firmware-interface-opensfi-specification-v0-3-pdf)
+
 ## Workstream Team Leads:
 | Organization | Representative |
 | :---- | :---- |
