@@ -50,4 +50,4 @@ The **Unified Platform Configuration Interface (UPCI)** workstream is dedicated 
 | Microsoft | [Giri Mudusuru](mailto:girimudusuru@microsoft.com) |
 | MiTAC | [Hancock Chang](mailto:hancock.chang@mitaccomputing.com) |
 | Open Source Firmware Foundation (OSFF) | [Christian Walter](mailto:christian.walter@9elements.com)  |
-
+| Oracle | [Sammy Nachimuthu](mailto:sammy.nachimuthu@oracle.com)  |
