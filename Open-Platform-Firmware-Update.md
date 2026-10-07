@@ -31,3 +31,9 @@ To establish an open, standardized framework for runtime firmware updates that m
 * **Traditional Cold-Boot Methods:** Standard update paths mandating complete platform power cycles or full system resets.  
 * **Pure OS/Application Patching:** Software updates confined strictly to the operating system or application layers.
 
+## Workstream Team Leads:
+| Organization | Representative |
+| :---- | :---- |
+| Microsoft| [Vishal Soni](mailto:vishal.soni@microsoft.com) |
+| Oracle | [Sammy Nachimuthu](mailto:sammy.nachimuthu@oracle.com) |
+
