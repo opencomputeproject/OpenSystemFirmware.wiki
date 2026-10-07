@@ -31,9 +31,8 @@ This Project is open to the public and we welcome all those who would like to be
 
 ===Project Leads===
 
-:- [mailto:sammy.nachimuthu@ocproject.net Sammy Nachimuthu]
+:- [mailto:sammy.nachimuthu@ocproject.net Sammy Nachimuthu] (Oracle)
 :- [mailto:raj.kapoor@ocproject.net Raj Kapoor] (AMD)
-:- [mailto:verdun@hpe.com Jean-Marie Verdun] (HPe)
 
 ==Workstreams==
 The following workstreams are currently active:
@@ -42,9 +41,13 @@ The following workstreams are currently active:
 
 :- [https://github.com/opencomputeproject/OpenSystemFirmware/wiki/Open-Silicon-Firmware-Interface Open Silicon Firmware Interface (openSFI)]
 
-===Unified Platform Configuration (UPC)=== 
+===Unified Platform Configuration Interface (UPCI)=== 
 
-:- [https://github.com/opencomputeproject/OpenSystemFirmware/wiki/Unified-Platform-Configuration Unified Platform Configuration (UPC)] 
+:- [https://github.com/opencomputeproject/OpenSystemFirmware/wiki/Unified-Platform-Configuration Unified Platform Configuration Interface (UPCI)] 
+
+===Open Platform Firmware Update=== 
+
+:- [https://github.com/opencomputeproject/OpenSystemFirmware/wiki/Open-Platform-Firmware-Update Open Platform Firmware Update] 
 
 ==OCP Marketplace==
 
